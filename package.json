@@ -1,0 +1,13 @@
+{
+  "name": "nodekiller",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "See which Node processes are holding ports, and kill them",
+  "bin": { "nodekiller": "nodekiller.js" },
+  "scripts": {
+    "start": "node nodekiller.js",
+    "list": "node nodekiller.js list"
+  },
+  "engines": { "node": ">=18" }
+}
