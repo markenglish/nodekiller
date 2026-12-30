@@ -2,6 +2,8 @@
 
 Shows which Node (and Bun/Deno) processes are holding ports, and kills them. No dependencies, so there is nothing to install.
 
+![nodekiller listing three Node processes with their ports, projects and Kill buttons](screenshot.png)
+
 ## Get it
 
 Needs Node 18 or newer.
